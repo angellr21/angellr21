@@ -57,6 +57,7 @@ Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production
 
 | System | Sector / Region | Highlights |
 | --- | --- | --- |
+| [**`go-safedial`**](https://github.com/angellr21/go-safedial) | Open Source · Go Security | Zero-dependency Go 1.24 IP-pinned SSRF-proof `DialContext` (RFC1918/loopback/CGNAT/NAT64/metadata) + loopback HTTP/CONNECT egress proxy for AI agents, MCP servers, and headless browsers |
 | [**`whatsapp-coexistence-starter`**](https://github.com/angellr21/whatsapp-coexistence-starter) | Open Source · Meta API | Zero-dependency Node.js + Go starter for WhatsApp Business App Coexistence & Cloud API (HMAC `X-Hub-Signature-256`, `smb_message_echoes`, BSUID parsing, n8n forwarding) |
 | [**Mercado Libre Sync Portal**](https://angellr21.com/conectar-mercadolibre/) | E-Commerce · LATAM | Official OAuth 2.0 + S256 PKCE catalog, pricing, inventory, question, and order alert sync |
 | [**Placca**](https://placca.co/) | Manufacturing B2B (CO) | Custom pins, coins & medals platform ([case study](https://angellr21.com/journal/placca/)): live online quote engine, Colombia payments (Wompi, Bold, PSE, Nequi, cards), blueprint approval portal, 12-stage automated emails |
