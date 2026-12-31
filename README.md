@@ -5,7 +5,7 @@
 Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production MCP servers, multi-source intelligence pipelines, official Meta/e-commerce integrations, and sub-second mobile web systems across the **United States, Latin America, Venezuela, and Europe**.
 
 [![Website](https://img.shields.io/badge/Website-angellr21.com-ADFF1C?style=for-the-badge&logo=googlechrome&logoColor=090B0E)](https://angellr21.com/)
-[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-angellr21--radar-11141B?style=for-the-badge&logo=anthropic&logoColor=ADFF1C)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-angellr21--radar-11141B?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest)
 [![Glama](https://img.shields.io/badge/Glama-MCP_Connector-16A34A?style=for-the-badge)](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar)
 [![mcptry](https://mcptry.com/badge/io.github.angellr21/angellr21-radar)](https://mcptry.com/servers/io.github.angellr21/angellr21-radar)
 [![Meta Tech Provider](https://img.shields.io/badge/Meta-Tech_Provider-0866FF?style=for-the-badge&logo=meta&logoColor=white)](https://angellr21.com/conectar-whatsapp/)
@@ -40,7 +40,7 @@ Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production
 - **Problem:** Android accessibility expanders break under Android 14–17 foreground service restrictions and lack programmable snippet management or safe team-wide sync.
 - **Architecture:** Maintained **GPLv3 fork** of [`estiaksoyeb/TypeAssist`](https://github.com/estiaksoyeb/TypeAssist) (**Android 14–17 Kotlin / Jetpack Compose**, `arm64-v8a`, zero extra Gradle dependencies). Combines `AccessibilityService` with `specialUse` FGS compliance, dynamic macros (`#{date}`, `#{time}`, `#{clipboard}`, `#{cursor}`), an opt-in **256-bit Bearer local MCP/REST server** (`/mcp`) for natural-language macro editing, and opt-in **`ETag`/`304` HTTPS remote pull sync**.
 - **Safeguards:** Opt-in local MCP with strict key redaction and 1-tap rollback; remote sync never reads or overwrites local AI keys/providers; `Matcher.quoteReplacement` `$` safety, MainLooper dispatch, and Undo re-entrancy guards.
-- **Proof:** Signed `v4.4.0` builds (`Full` + `F-Droid`), **28/28 unit tests passing**, and 4 open upstream PRs on `estiaksoyeb/TypeAssist`: [`#26`](https://github.com/estiaksoyeb/TypeAssist/pull/26) (Android 14–17 FGS), [`#27`](https://github.com/estiaksoyeb/TypeAssist/pull/27) (Macros), [`#28`](https://github.com/estiaksoyeb/TypeAssist/pull/28) (Local MCP/REST), and [`#29`](https://github.com/estiaksoyeb/TypeAssist/pull/29) (Remote HTTPS Sync).
+- **Proof:** Signed `v4.4.0` builds (`Full` + `F-Droid`), **28/28 unit tests passing**, and 4 open upstream PRs (as of Dec 30, 2026) on `estiaksoyeb/TypeAssist`: [`#26`](https://github.com/estiaksoyeb/TypeAssist/pull/26) (Android 14–17 FGS), [`#27`](https://github.com/estiaksoyeb/TypeAssist/pull/27) (Macros), [`#28`](https://github.com/estiaksoyeb/TypeAssist/pull/28) (Local MCP/REST), and [`#29`](https://github.com/estiaksoyeb/TypeAssist/pull/29) (Remote HTTPS Sync).
 
 ---
 
@@ -73,7 +73,7 @@ Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production
 ## Anonymized Production Patterns
 
 - **Offline-first geospatial fleet dispatch:** SQLite write-ahead buffering and location constraint validation designed to tolerate sustained mobile connectivity drops without losing dispatch events.
-- **Real-time screen/transcript capture assistant:** Low-latency capture pipeline routed over a private Tailscale/ADB bridge with deterministic fallback controls.
+- **Real-time screen/transcript capture assistant:** Low-latency capture pipeline routed over a private ADB bridge with deterministic fallback controls.
 
 ---
 
