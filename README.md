@@ -1,92 +1,88 @@
 # Ángel Armando López Ramírez — ANGELLR21
 
-**Verified Meta Tech Provider · Live Market Intelligence Engineer (Go / Python / MCP) · Full Stack Web & AI Automation Architect**
+**Systems & AI Automation Engineer — Production MCP/Agent Infrastructure, Go/TypeScript Edge Backends & High-Speed Web Engineering**
 
-Founder of [**ANGELLR21**](https://angellr21.com/) — building fast mobile web platforms, official Meta WhatsApp Business onboarding infrastructure, and live multi-source market intelligence systems for businesses and marketing agencies across the **United States, Latin America, Venezuela, and Europe**.
+Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production MCP servers, multi-source intelligence pipelines, official Meta/e-commerce integrations, and sub-second mobile web systems across the **United States, Latin America, Venezuela, and Europe**.
 
 [![Website](https://img.shields.io/badge/Website-angellr21.com-ADFF1C?style=for-the-badge&logo=googlechrome&logoColor=090B0E)](https://angellr21.com/)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-angellr21--radar-11141B?style=for-the-badge&logo=anthropic&logoColor=ADFF1C)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest)
+[![Glama](https://img.shields.io/badge/Glama-MCP_Connector-16A34A?style=for-the-badge)](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar)
+[![mcptry](https://mcptry.com/badge/io.github.angellr21/angellr21-radar)](https://mcptry.com/servers/io.github.angellr21/angellr21-radar)
 [![Meta Tech Provider](https://img.shields.io/badge/Meta-Tech_Provider-0866FF?style=for-the-badge&logo=meta&logoColor=white)](https://angellr21.com/conectar-whatsapp/)
-[![TypeAssist v4.4.0](https://img.shields.io/badge/TypeAssist-v4.4.0_Release-11141B?style=for-the-badge&logo=android&logoColor=ADFF1C)](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0)
-[![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-%2326%E2%80%93%2329_Open-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/estiaksoyeb/TypeAssist/pulls)
-[![Free Audit](https://img.shields.io/badge/24h_Audit-Start_Here-11141B?style=for-the-badge&logo=speedtest&logoColor=ADFF1C)](https://angellr21.com/evaluacion/)
+[![Google Reviews](https://img.shields.io/badge/Google_Reviews-5.0%E2%98%85-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://g.page/r/CVWPgRgqWvfPEBM/review)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-angellr21-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/angellr21)
 
 ---
 
-## Core Infrastructure & Services
+## Flagship Systems
 
-### 1. Official WhatsApp Business Onboarding (Verified Meta Tech Provider)
-- Live onboarding portal at [**angellr21.com/conectar-whatsapp**](https://angellr21.com/conectar-whatsapp/) supporting **WhatsApp Business App Coexistence** (keep your phone app, chats, and contacts while adding 24/7 Cloud API automation) and dedicated Cloud API lines.
-- Built for businesses, agencies, and automation teams (`n8n`, `Make`, custom AI agents) who want official Meta compliance without risking banned numbers from unofficial wrappers.
-- Open-source starter kit: [**`angellr21/whatsapp-coexistence-starter`**](https://github.com/angellr21/whatsapp-coexistence-starter)
+### 1. ANGELLR21 Radar — Production Remote MCP Server
+**Repo:** [`angellr21/angellr21-radar-mcp`](https://github.com/angellr21/angellr21-radar-mcp) · **Portal:** [radar.angellr21.com](https://radar.angellr21.com) · **Docs:** [radar.angellr21.com/docs](https://radar.angellr21.com/docs)
 
-### 2. Live Market Intelligence & Developer Trends Engine (Go + Python + MCP)
-- Real-time competitive intelligence combining **25+ live data sources**: Google Maps Places, CrUX field mobile speed, Meta Ad Library, YouTube, LinkedIn, TikTok, BigQuery Trends, GitHub Repos/Issues, Reddit, and Hacker News.
-- Compiled **Go dashboard** with live streaming execution and clean white-label executive briefs built for business owners and marketing agencies.
-
-### 3. Official E-Commerce Integrations & High-Speed Web Engineering
-- Sub-1.5s mobile websites and commission-free online stores with direct WhatsApp ordering, local & international payments (Cards, ACH, Zelle, Stripe, Pago Móvil with live exchange rates).
-- Official **Mercado Libre OAuth 2.0 + S256 PKCE** sync portal ([angellr21.com/conectar-mercadolibre](https://angellr21.com/conectar-mercadolibre/)) for catalog, pricing, stock, questions, and real-time order alerts.
-
-### 4. Open-Source Android Text Automation, Local MCP & Team Sync ([`angellr21/TypeAssist`](https://github.com/angellr21/TypeAssist))
-
-[![Release v4.4.0](https://img.shields.io/badge/Release-v4.4.0-ADFF1C?style=flat-square&logo=github&logoColor=090B0E)](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0)
-[![Unit Tests](https://img.shields.io/badge/Unit_Tests-28%2F28_Passing-16A34A?style=flat-square&logo=checkmarx&logoColor=white)](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0)
-[![GPLv3](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](https://github.com/angellr21/TypeAssist/blob/master/LICENSE)
-[![PR #26](https://img.shields.io/badge/PR_%2326-Android_14--17_FGS_Fix-1F6FEB?style=flat-square&logo=git&logoColor=white)](https://github.com/estiaksoyeb/TypeAssist/pull/26)
-[![PR #27](https://img.shields.io/badge/PR_%2327-Smart_Snippet_Macros-1F6FEB?style=flat-square&logo=git&logoColor=white)](https://github.com/estiaksoyeb/TypeAssist/pull/27)
-[![PR #28](https://img.shields.io/badge/PR_%2328-Local_MCP_%26_REST-1F6FEB?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/estiaksoyeb/TypeAssist/pull/28)
-[![PR #29](https://img.shields.io/badge/PR_%2329-Remote_HTTPS_Sync-1F6FEB?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/estiaksoyeb/TypeAssist/pull/29)
-
-- Maintained **GPLv3 fork** of [`estiaksoyeb/TypeAssist`](https://github.com/estiaksoyeb/TypeAssist) (`arm64-v8a`, zero extra Gradle dependencies) unifying all 4 upstream PRs into signed [`v4.4.0`](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0) releases (`Full` + `F-Droid` variants):
-  - **Android 14–17 Foreground Service Fix ([#26](https://github.com/estiaksoyeb/TypeAssist/pull/26)):** `specialUse` FGS compliance, `Matcher.quoteReplacement` `$` safety, MainLooper dispatch, and Undo re-entrancy protection.
-  - **Smart Snippet Macros ([#27](https://github.com/estiaksoyeb/TypeAssist/pull/27)):** `#{date}`, `#{time}`, `#{clipboard}` (with `ACTION_PASTE` fallback on Android 10+), and `#{cursor}` placement.
-  - **Opt-In Local MCP & REST Server ([#28](https://github.com/estiaksoyeb/TypeAssist/pull/28)):** Natural-language snippet/trigger editing from Claude, Cursor, or Antigravity over Streamable HTTP (`/mcp`) with 256-bit Bearer auth, strict key redaction, and 1-tap rollback.
-  - **Opt-In Remote Config Pull Sync ([#29](https://github.com/estiaksoyeb/TypeAssist/pull/29)):** `ETag`/`304` HTTPS bundle sync across team phones without ever touching local AI keys or providers.
-- Case study & plain-language guide: [**angellr21.com/journal/typeassist-mcp**](https://angellr21.com/journal/typeassist-mcp/)
+- **Problem:** AI agents and agencies rely on brittle HTML scraping and uncalibrated local heuristics that break under rate limits, leak tenant data, or burn credits on retries.
+- **Architecture:** Multi-tenant **Go 1.24** backend behind **Cloudflare Workers + D1** serving **Remote MCP (`Streamable HTTP · 2025-03-26`)** and REST `/v1` (`OpenAPI 3.1`). Runs **3×3 spatial grid** sampling with **95% Wilson confidence intervals**, native web-gap probing, and **`ai-demand`** analysis across 5 live AI sources (Anthropic Economic Index, AllenAI WildChat, LMSYS-Chat-1M with third-party license guard, OpenRouter Data API, and Cloudflare Radar AI), returning `< 4 KB` derived JSON payloads (`agent_compact`).
+- **Safeguards:** Constant-time SHA-256 Bearer key auth locked to `role = "client"` for BOLA safety; atomic `(owner_sub, idem_key)` idempotency before credit deduction; IP-pinned **`SafeDialContext`** egress proxy preventing SSRF/DNS rebinding; automated 30-day TTL purge; **Zero-PII `Radar Pulse`** closed-loop telemetry.
+- **Proof:** Published and live on the [**Official MCP Registry** (`io.github.angellr21/angellr21-radar`, v3.1.0)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest), [**Glama**](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar), and [**mcptry**](https://mcptry.com/servers/io.github.angellr21/angellr21-radar).
 
 ---
 
-## Technology Stack
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Meta WhatsApp API](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-11141B?style=flat-square&logo=anthropic&logoColor=ADFF1C)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=090B0E)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+### 2. Market Intelligence (`market-intel`) — Live Multi-Source Research Engine
+- **Problem:** Manual competitive research across maps, ad libraries, speed telemetry, and developer ecosystems produces stale spreadsheets with irreproducible scores.
+- **Architecture:** **Python `FastMCP` stdio server** paired with a modular CLI orchestrating **25+ live APIs** (Google Places, PageSpeed/CrUX, Google Ads, Meta Ad Library & Delivery Estimate, YouTube, LinkedIn, TikTok, GitHub, Reddit, Hacker News) plus **BigQuery** public datasets (`maximumBytesBilled` cost ceiling) and reproducible **`numpy` / `scipy`** statistical scoring.
+- **Safeguards:** Strict separation between open public signals and authorized client analytics, derived metrics only (no raw API dumps stored), and hard BigQuery byte caps per query.
+- **Proof:** Powers the research engine and scientific methodology behind ANGELLR21 Radar (engine/server scope only — no private prospect lists or client datasets exposed).
 
 ---
 
-## Selected Production Systems (10+ Live)
+### 3. TypeAssist v4.4.0 — Android Text Automation, Local MCP & Team Sync
+**Repo:** [`angellr21/TypeAssist`](https://github.com/angellr21/TypeAssist) · **Release:** [`v4.4.0`](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0) · **Case Study:** [angellr21.com/journal/typeassist-mcp](https://angellr21.com/journal/typeassist-mcp/)
+
+- **Problem:** Android accessibility expanders break under Android 14–17 foreground service restrictions and lack programmable snippet management or safe team-wide sync.
+- **Architecture:** Maintained **GPLv3 fork** of [`estiaksoyeb/TypeAssist`](https://github.com/estiaksoyeb/TypeAssist) (**Android 14–17 Kotlin / Jetpack Compose**, `arm64-v8a`, zero extra Gradle dependencies). Combines `AccessibilityService` with `specialUse` FGS compliance, dynamic macros (`#{date}`, `#{time}`, `#{clipboard}`, `#{cursor}`), an opt-in **256-bit Bearer local MCP/REST server** (`/mcp`) for natural-language macro editing, and opt-in **`ETag`/`304` HTTPS remote pull sync**.
+- **Safeguards:** Opt-in local MCP with strict key redaction and 1-tap rollback; remote sync never reads or overwrites local AI keys/providers; `Matcher.quoteReplacement` `$` safety, MainLooper dispatch, and Undo re-entrancy guards.
+- **Proof:** Signed `v4.4.0` builds (`Full` + `F-Droid`), **28/28 unit tests passing**, and 4 open upstream PRs on `estiaksoyeb/TypeAssist`: [`#26`](https://github.com/estiaksoyeb/TypeAssist/pull/26) (Android 14–17 FGS), [`#27`](https://github.com/estiaksoyeb/TypeAssist/pull/27) (Macros), [`#28`](https://github.com/estiaksoyeb/TypeAssist/pull/28) (Local MCP/REST), and [`#29`](https://github.com/estiaksoyeb/TypeAssist/pull/29) (Remote HTTPS Sync).
+
+---
+
+### 4. TableroWOD & Transactional Systems
+
+- **TableroWOD** *(architecture-only · private repository)*
+  - **Problem:** Community fitness boxes need multi-tenant leaderboards, athlete progression, and retention jobs without per-seat SaaS bloat or cross-tenant leaks.
+  - **Architecture:** Strict **`box_id` multi-tenant isolation** across transactional **PHP 8.2 PDO** workflows, a static **Go CLI** for cron leaderboards and retention processing, and a client-side **Rust → WASM** analytics module powering `1RM` curves, recovery/load metrics, and `WODIS`/CSV exports. Server-rendered PHP views handle `MET` calculations outside the WASM module.
+- **ANGELLR21 Shopify App** *(architecture-only)*
+  - **Problem:** Merchants selling across currency fluctuations need embedded WhatsApp ordering and exchange-rate sync without brittle external dashboards or hardcoded theme scripts.
+  - **Architecture:** Embedded **React Router + TypeScript + Polaris + Prisma + billing** app storing configuration exclusively in app-owned metafields (`currentAppInstallation`, namespace `a21_config` in `a21-config.server.ts`), paired with a **`Theme App Extension`** (`whatsapp-concierge`), automated BCV rate sync, GDPR compliance webhooks, and a PHP OAuth bridge.
+
+#### Additional Open-Source & Production Systems
 
 | System | Sector / Region | Highlights |
 | --- | --- | --- |
+| [**`whatsapp-coexistence-starter`**](https://github.com/angellr21/whatsapp-coexistence-starter) | Open Source · Meta API | Zero-dependency Node.js + Go starter for WhatsApp Business App Coexistence & Cloud API (HMAC `X-Hub-Signature-256`, `smb_message_echoes`, BSUID parsing, n8n forwarding) |
+| [**Mercado Libre Sync Portal**](https://angellr21.com/conectar-mercadolibre/) | E-Commerce · LATAM | Official OAuth 2.0 + S256 PKCE catalog, pricing, inventory, question, and order alert sync |
+| [**Placca**](https://placca.co/) | Manufacturing B2B (CO) | Custom pins, coins & medals platform ([case study](https://angellr21.com/journal/placca/)): live online quote engine, Colombia payments (Wompi, Bold, PSE, Nequi, cards), blueprint approval portal, 12-stage automated emails |
 | [**La Pasta**](https://lapastave.com/) | Food & Dining (VE) | Sub-second mobile PWA menu, Gemini AI virtual waiter, commission-free WhatsApp orders |
-| [**Eickermanns Services**](https://eickermannshandyman.com/) | Home Services (US · FL) | Bilingual EN/ES conversion platform, instant photo quote intake, local SEO/GEO |
-| [**Placca**](https://placca.co/) | Industrial B2B (CO / ES) | Real-time CNC laser cutting parametric quote engine (<10ms calculation) |
-| [**Studio 3150**](https://studio3150.com/) | Editorial Photography (US · DMV) | Ultra-fast high-ticket portfolio & inquiry intake (<0.8s mobile load) |
-| [**Dra. Biulimar Alejos**](https://biulimaralejos.com/) | Healthcare (ES · Barcelona) | Behavioral health platform, clinical triage intake, GDPR compliant |
-| [**Hoper Guard Insurance**](https://hoperguardinsurance.com/) | Insurance (US) | Bilingual interactive assistant, instant PDF quote generator & booking |
-| [**ARO Group Services**](https://github.com/angellr21/Technical-Case-Study) | Legal / Immigration | Client-side WASM/ONNX biometric image processing & USCIS OAuth2 tracking |
-| [**TypeAssist v4.4.0**](https://github.com/angellr21/TypeAssist/releases/tag/v4.4.0) | Open Source · Android / MCP | GPLv3 text & AI expander with Local MCP server, Remote HTTPS team sync, macros & Android 14–17 FGS fixes ([Case Study](https://angellr21.com/journal/typeassist-mcp/)) |
+| [**TrustGo**](https://angellr21.com/journal/trustgo/) | Logistics (VE) | Urban delivery & fleet control for 55+ partner merchants and 30+ couriers with offline-tolerant mobile ops and 0% external commissions |
+| [**Eickermanns Services**](https://eickermannshandyman.com/) | Home Services (US · FL) | Bilingual EN/ES platform with instant photo quote intake and local search optimization |
+| [**Studio 3150**](https://studio3150.com/) | Editorial Photography (US · DMV) | High-ticket portfolio & inquiry intake (<0.8s mobile load) |
+| [**Dra. Biulimar Alejos**](https://biulimaralejos.com/) | Healthcare (ES · Barcelona) | International booking platform with automatic timezone detection, GDPR compliance, and prepaid intake |
+| [**Hoper Guard Insurance**](https://hoperguardinsurance.com/) | Insurance (US) | Bilingual interactive assistant, instant PDF quote generator, and automated booking |
+| [**ARO Group Services**](https://github.com/angellr21/Technical-Case-Study) | Legal / Immigration | Client-side WASM/ONNX biometric image processing & OAuth2 tracking ([public case study](https://github.com/angellr21/Technical-Case-Study)) |
 
 ---
 
-## Connect & Work Together
+## Anonymized Production Patterns
+
+- **Offline-first geospatial fleet dispatch:** SQLite write-ahead buffering and location constraint validation designed to tolerate sustained mobile connectivity drops without losing dispatch events.
+- **Real-time screen/transcript capture assistant:** Low-latency capture pipeline routed over a private Tailscale/ADB bridge with deterministic fallback controls.
+
+---
+
+## Connect
 
 - **Website:** [angellr21.com](https://angellr21.com/)
 - **Official WhatsApp Onboarding (Meta Tech Provider):** [angellr21.com/conectar-whatsapp](https://angellr21.com/conectar-whatsapp/)
 - **24-Hour Project Assessment & Agency Partnerships:** [angellr21.com/evaluacion](https://angellr21.com/evaluacion/)
-- **Corporate Email:** `angel@angellr21.com`
+- **Email:** `angel@angellr21.com`
 - **Google Reviews (5.0★):** [View Verified Profile](https://g.page/r/CVWPgRgqWvfPEBM/review)
+- **LinkedIn:** [linkedin.com/in/angellr21](https://linkedin.com/in/angellr21)
 - **Direct WhatsApp:** [+58 424-6865535](https://wa.me/584246865535)
