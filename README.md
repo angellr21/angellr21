@@ -40,7 +40,7 @@ Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production
 - **Problem:** Android accessibility expanders break under Android 14–17 foreground service restrictions and lack programmable snippet management or safe team-wide sync.
 - **Architecture:** Maintained **GPLv3 fork** of [`estiaksoyeb/TypeAssist`](https://github.com/estiaksoyeb/TypeAssist) (**Android 14–17 Kotlin / Jetpack Compose**, `arm64-v8a`, zero extra Gradle dependencies). Combines `AccessibilityService` with `specialUse` FGS compliance, dynamic macros (`#{date}`, `#{time}`, `#{clipboard}`, `#{cursor}`), an opt-in **256-bit Bearer local MCP/REST server** (`/mcp`) for natural-language macro editing, and opt-in **`ETag`/`304` HTTPS remote pull sync**.
 - **Safeguards:** Opt-in local MCP with strict key redaction and 1-tap rollback; remote sync never reads or overwrites local AI keys/providers; `Matcher.quoteReplacement` `$` safety, MainLooper dispatch, and Undo re-entrancy guards.
-- **Proof:** Signed `v4.4.0` builds (`Full` + `F-Droid`), **28/28 unit tests passing**, and 4 open upstream PRs (as of Dec 30, 2026) on `estiaksoyeb/TypeAssist`: [`#26`](https://github.com/estiaksoyeb/TypeAssist/pull/26) (Android 14–17 FGS), [`#27`](https://github.com/estiaksoyeb/TypeAssist/pull/27) (Macros), [`#28`](https://github.com/estiaksoyeb/TypeAssist/pull/28) (Local MCP/REST), and [`#29`](https://github.com/estiaksoyeb/TypeAssist/pull/29) (Remote HTTPS Sync).
+- **Proof:** Signed `v4.4.0` builds (`Full` + `F-Droid`), **28/28 unit tests passing**, **2 merged upstream PRs** on `estiaksoyeb/TypeAssist` ([`#26`](https://github.com/estiaksoyeb/TypeAssist/pull/26) Android 14–17 FGS, [`#27`](https://github.com/estiaksoyeb/TypeAssist/pull/27) Macros — merged Jan 1, 2027) and **2 open upstream PRs** ([`#28`](https://github.com/estiaksoyeb/TypeAssist/pull/28) Local MCP/REST, [`#29`](https://github.com/estiaksoyeb/TypeAssist/pull/29) Remote HTTPS Sync).
 
 ---
 
@@ -81,7 +81,7 @@ Founder of [**ANGELLR21**](https://angellr21.com/). I design and ship production
 
 ## Connect
 
-- **Website:** [angellr21.com](https://angellr21.com/)
+- **Website:** [angellr21.com](https://angellr21.com/) · Listed in [`llms-txt-hub` (#4262)](https://github.com/thedaviddias/llms-txt-hub/pull/4262)
 - **Official WhatsApp Onboarding (Meta Tech Provider):** [angellr21.com/conectar-whatsapp](https://angellr21.com/conectar-whatsapp/)
 - **24-Hour Project Assessment & Agency Partnerships:** [angellr21.com/evaluacion](https://angellr21.com/evaluacion/)
 - **Email:** `angel@angellr21.com`
